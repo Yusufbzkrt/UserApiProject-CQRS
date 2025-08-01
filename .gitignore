@@ -1,0 +1,39 @@
+# Visual Studio geçici dosyalarý
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Build sonuçlarý
+bin/
+obj/
+
+# Publish sonuçlarý
+publish/
+
+# Kullanýcýya özel ayarlar
+appsettings.Development.json
+
+# Rider IDE dosyalarý (eðer kullanýyorsan)
+.idea/
+
+# NuGet paketleri
+*.nupkg
+*.snupkg
+packages/
+
+# Dotnet restore cache
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Diðer
+*.pidb
+*.booproj
+*.svd
+
+# SQLite dosyalarý (varsa)
+*.db
+
+# Kendi eklemelerin varsa buraya yazabilirsin
